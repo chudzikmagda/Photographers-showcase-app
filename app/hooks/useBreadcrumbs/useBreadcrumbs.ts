@@ -12,7 +12,7 @@ export function useBreadcrumbs(baseKey: string): BreadcrumbItem[] {
   return [
     { label: t(`${baseKey}.breadcrumbs.start`), path: '/' },
     ...segments.map((segment, index) => {
-      const label = t(`${baseKey}.breadcrumbs.${segment}`);
+      const label = t(`${baseKey}.breadcrumbs.${segment.toLowerCase()}`);
       const path = '/' + segments.slice(0, index + 1).join('/');
       return { label, path };
     }),
