@@ -4,4 +4,9 @@
 .layout {
   @include flex($justify-content: center);
   min-height: 100vh;
+  min-height: 100dvh;
+
+  @include breakpoint(xlarge) {
+    padding-left: calc(100vw - 100%);
+  }
 }
