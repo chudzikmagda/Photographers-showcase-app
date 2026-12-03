@@ -1,7 +1,12 @@
 @use '~/assets/styles/mixins.scss' as *;
+@use '~/assets/styles/variables.scss' as *;
 @use '~/assets/styles/wrappers.scss' as *;
 
 .about-me {
+  &__breadcrumbs {
+    margin-bottom: $padding-basic * 3;
+  }
+
   &__intro {
     font-size: 1.111rem;
     line-height: 1.5;

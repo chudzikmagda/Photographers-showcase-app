@@ -36,5 +36,9 @@
       "header": "Coś poszło nie tak...",
       "content": "Twoja wiadomość nie została do mnie wysłana. Zamknij to okno, sprawdź poprawność swojej wiadomości i spróbuj wysłać ją jeszcze raz."
     }
+  },
+  "breadcrumbs": {
+    "start": "Start",
+    "contact": "Kontakt"
   }
 }

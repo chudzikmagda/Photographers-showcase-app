@@ -36,5 +36,9 @@
       "header": "Something went wrong...",
       "content": "Your message was not sent to me. Close this window, check the correctness of your message, and try sending it again."
     }
+  },
+  "breadcrumbs": {
+    "start": "Home",
+    "contact": "Contact"
   }
 }
