@@ -7,10 +7,13 @@ import { ContentType } from '~/components/layout-elements/content/content.types'
 import Layout from '~/components/layout-elements/layout/Layout';
 import Alert from '~/components/ui-elements/alert/Alert';
 import { AlertType } from '~/components/ui-elements/alert/alert.types';
+import Breadcrumbs from '~/components/ui-elements/breadcrumbs/Breadcrumbs';
+import type { BreadcrumbItem } from '~/components/ui-elements/breadcrumbs/breadcrumbs.types';
 import Button from '~/components/ui-elements/button/Button';
 import { ButtonApperance, ButtonType } from '~/components/ui-elements/button/button.types';
 import Input from '~/components/ui-elements/form/input/Input';
 import Textarea from '~/components/ui-elements/form/Textarea/Textarea';
+import { useBreadcrumbs } from '~/hooks/useBreadcrumbs/useBreadcrumbs';
 import styles from '~/views/contact-view/contact-view.module.scss';
 import {
   type ContactForm,
@@ -21,6 +24,8 @@ import {
 
 const ContactView: React.FC = () => {
   const { t } = useTranslation();
+  const baseKey = 'ContactView';
+  const breadcrumbItems: BreadcrumbItem[] = useBreadcrumbs(baseKey);
   const alertRef = useRef<HTMLDivElement | null>(null);
 
   const initialContactFormValues: ContactForm = {
@@ -147,61 +152,66 @@ const ContactView: React.FC = () => {
     <>
       <Layout
         content={
-          <div className={styles['wrapper-s']}>
-            <h1>{t('ContactView.heading')}</h1>
-            <form method="POST" onSubmit={sendMessage} className={styles['contact-form']}>
-              <span className={styles['contact-form__info']}>{t('ContactView.form.info')}</span>
-              <Input
-                id="name"
-                name="name"
-                label={t('ContactView.form.nameInput.label')}
-                placeholder={t('ContactView.form.nameInput.placeholder')}
-                value={contactFormValues.name.value}
-                error={contactFormValues.name.error}
-                required={true}
-                onValueChange={(value: string) =>
-                  onInputValueChange(value, ContactFormFieldNames.NAME)
-                }
-              />
-              <Input
-                id="email"
-                name="email"
-                value={contactFormValues.email.value}
-                label={t('ContactView.form.emailInput.label')}
-                placeholder={t('ContactView.form.emailInput.placeholder')}
-                error={contactFormValues.email.error}
-                required={true}
-                onValueChange={(value: string) =>
-                  onInputValueChange(value, ContactFormFieldNames.EMAIL)
-                }
-              />
-              <Textarea
-                id="message"
-                name="message"
-                label={t('ContactView.form.textarea.label')}
-                placeholder={t('ContactView.form.textarea.placeholder')}
-                value={contactFormValues.message.value}
-                error={contactFormValues.message.error}
-                required={true}
-                onValueChange={(value: string) =>
-                  onInputValueChange(value, ContactFormFieldNames.MESSAGE)
-                }
-              />
-              <div className={styles['contact-form__buttons']}>
-                <Button
-                  type={ButtonType.RESET}
-                  apperance={ButtonApperance.TEXT}
-                  cta={t('ContactView.form.resetButton')}
-                  onClick={resetForm}
+          <>
+            <div className={styles.wrapper}>
+              <Breadcrumbs items={breadcrumbItems} />
+            </div>
+            <div className={styles['wrapper-s']}>
+              <h1>{t('ContactView.heading')}</h1>
+              <form method="POST" onSubmit={sendMessage} className={styles['contact-form']}>
+                <span className={styles['contact-form__info']}>{t('ContactView.form.info')}</span>
+                <Input
+                  id="name"
+                  name="name"
+                  label={t('ContactView.form.nameInput.label')}
+                  placeholder={t('ContactView.form.nameInput.placeholder')}
+                  value={contactFormValues.name.value}
+                  error={contactFormValues.name.error}
+                  required={true}
+                  onValueChange={(value: string) =>
+                    onInputValueChange(value, ContactFormFieldNames.NAME)
+                  }
                 />
-                <Button
-                  type={ButtonType.SUBMIT}
-                  cta={t('ContactView.form.submitButton')}
-                  disabled={isButtonDisabled()}
+                <Input
+                  id="email"
+                  name="email"
+                  value={contactFormValues.email.value}
+                  label={t('ContactView.form.emailInput.label')}
+                  placeholder={t('ContactView.form.emailInput.placeholder')}
+                  error={contactFormValues.email.error}
+                  required={true}
+                  onValueChange={(value: string) =>
+                    onInputValueChange(value, ContactFormFieldNames.EMAIL)
+                  }
                 />
-              </div>
-            </form>
-          </div>
+                <Textarea
+                  id="message"
+                  name="message"
+                  label={t('ContactView.form.textarea.label')}
+                  placeholder={t('ContactView.form.textarea.placeholder')}
+                  value={contactFormValues.message.value}
+                  error={contactFormValues.message.error}
+                  required={true}
+                  onValueChange={(value: string) =>
+                    onInputValueChange(value, ContactFormFieldNames.MESSAGE)
+                  }
+                />
+                <div className={styles['contact-form__buttons']}>
+                  <Button
+                    type={ButtonType.RESET}
+                    apperance={ButtonApperance.TEXT}
+                    cta={t('ContactView.form.resetButton')}
+                    onClick={resetForm}
+                  />
+                  <Button
+                    type={ButtonType.SUBMIT}
+                    cta={t('ContactView.form.submitButton')}
+                    disabled={isButtonDisabled()}
+                  />
+                </div>
+              </form>
+            </div>
+          </>
         }
         contentType={ContentType.GRID}
       />

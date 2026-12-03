@@ -5,17 +5,25 @@ import { Link } from 'react-router';
 import heroImage from '~/assets/images/template/photographer-magda-chudzik.webp';
 import { ContentType } from '~/components/layout-elements/content/content.types';
 import PageShell from '~/components/layout-elements/page-shell/PageShell';
+import Breadcrumbs from '~/components/ui-elements/breadcrumbs/Breadcrumbs';
+import type { BreadcrumbItem } from '~/components/ui-elements/breadcrumbs/breadcrumbs.types';
 import { SocialMediaMenuVariant } from '~/components/ui-elements/social-media-menu/social-media-menu.types';
 import SocialMediaMenu from '~/components/ui-elements/social-media-menu/SocialMediaMenu';
+import { useBreadcrumbs } from '~/hooks/useBreadcrumbs/useBreadcrumbs';
 import styles from '~/views/about-view/about-view.module.scss';
 
 const AboutView: React.FC = () => {
   const { t } = useTranslation();
+  const baseKey = 'AboutView';
+  const breadcrumbItems: BreadcrumbItem[] = useBreadcrumbs(baseKey);
 
   return (
     <PageShell
       content={
         <>
+          <div className={`${styles.wrapper} ${styles['about-me__breadcrumbs']}`}>
+            <Breadcrumbs items={breadcrumbItems} />
+          </div>
           <div className={styles.wrapper}>
             <img src={heroImage} className={styles['about-me__heroImage']} alt="Magda Chudzik" />
           </div>
