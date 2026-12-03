@@ -6,10 +6,12 @@
   grid-template-columns: 1fr;
   width: 100%;
   height: calc(100vh - $header-height-xs - $footer-height-xs);
+  height: calc(100dvh - $header-height-xs - $footer-height-xs);
 
   @include breakpoint(large) {
     grid-template-columns: 1fr 1fr;
     height: calc(100vh - $header-height - $footer-height);
+    height: calc(100dvh - $header-height - $footer-height);
 
     &__description,
     &__hero {
