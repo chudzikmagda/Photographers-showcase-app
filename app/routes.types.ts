@@ -1,5 +1,6 @@
 export enum Paths {
   ABOUT = 'about',
+  AWARDS = 'awards',
   CITY = 'city',
   LANDSCAPE = 'landscape',
   BW_LANDSCAPE = 'black-and-white-landscape',
