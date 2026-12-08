@@ -5,6 +5,7 @@ import { Paths } from './routes.types';
 export default [
   index('routes/home.tsx'),
   route(Paths.ABOUT, 'routes/about.tsx'),
+  route(Paths.AWARDS, 'routes/awards.tsx'),
   route(Paths.CITY, 'routes/city.tsx'),
   route(Paths.CONTACT, 'routes/contact.tsx'),
   route(Paths.LANDSCAPE, 'routes/landscape.tsx'),
