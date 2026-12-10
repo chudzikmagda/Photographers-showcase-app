@@ -1,13 +1,14 @@
-// Auto-generated gallery metadata index — 2026-10-21 18:23:31
-import { galleryMetadataBwLandscapes } from './bw-landscapes';
+// Auto-generated gallery metadata index — 2026-12-09 19:51:06
 import { galleryMetadataCity } from './city';
 import { galleryMetadataColorLandscapes } from './color-landscapes';
-import { galleryMetadataProjectsKingOfBiebrzaRiver } from './projects-king-of-biebrza-river';
+import { galleryMetadataBwLandscapes } from './bw-landscapes';
 import { galleryMetadataProjectsWomensIceHockeyCracovia } from './projects-womens-ice-hockey-cracovia';
+import { galleryMetadataProjectsKingOfBiebrzaRiver } from './projects-king-of-biebrza-river';
 
 export {
-	galleryMetadataBwLandscapes,
 	galleryMetadataCity,
 	galleryMetadataColorLandscapes,
-	galleryMetadataProjectsKingOfBiebrzaRiver,
-	galleryMetadataProjectsWomensIceHockeyCracovia};
+	galleryMetadataBwLandscapes,
+	galleryMetadataProjectsWomensIceHockeyCracovia,
+	galleryMetadataProjectsKingOfBiebrzaRiver
+};
