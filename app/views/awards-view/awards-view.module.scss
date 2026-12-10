@@ -1,0 +1,140 @@
+@use '~/assets/styles/colors.scss' as *;
+@use '~/assets/styles/mixins.scss' as *;
+@use '~/assets/styles/variables.scss' as *;
+@use '~/assets/styles/wrappers.scss' as *;
+
+.awards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: $padding-basic * 3;
+
+  @include breakpoint(medium) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: $padding-basic * 4;
+  }
+
+  @include breakpoint(large) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  &__breadcrumbs {
+    margin-bottom: $padding-basic * 3;
+  }
+
+  &__years {
+    padding-bottom: $padding-basic * 4;
+
+    @include breakpoint(medium) {
+      padding-bottom: 0;
+    }
+  }
+
+  &__year {
+    color: $primary-color;
+    margin: 0;
+    padding: $padding-basic * 2 0;
+    border-bottom: 1px solid $primary-color-20;
+    font-size: 1.44rem;
+    font-weight: 500;
+
+    @include breakpoint(medium) {
+      margin: 1.38rem 0;
+      padding: 0;
+      border-bottom: 0;
+      font-size: 2.074rem;
+      font-weight: 400;
+    }
+
+    @include breakpoint(large) {
+      margin: 3rem 0 1.38rem;
+    }
+  }
+
+  &__year:has(&__year-toggle[aria-expanded='true']) {
+    border-bottom-color: transparent;
+  }
+
+  &__year-label {
+    display: none;
+
+    @include breakpoint(medium) {
+      display: inline;
+    }
+  }
+
+  &__year-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+
+    &:focus-visible {
+      outline: 2px solid $primary-color;
+      outline-offset: 4px;
+    }
+
+    @include breakpoint(medium) {
+      display: none;
+    }
+  }
+
+  &__year-icon {
+    flex-shrink: 0;
+  }
+
+  &__year-content {
+    display: grid;
+    grid-template-rows: 1fr;
+    visibility: visible;
+    transition:
+      grid-template-rows 0.35s ease,
+      visibility 0s;
+
+    &--collapsed {
+      grid-template-rows: 0fr;
+      visibility: hidden;
+      transition:
+        grid-template-rows 0.35s ease,
+        visibility 0s 0.35s;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      transition: none;
+    }
+
+    @include breakpoint(medium) {
+      grid-template-rows: 1fr;
+      visibility: visible;
+      transition: none;
+    }
+  }
+
+  &__year-content-inner {
+    min-height: 0;
+    overflow: hidden;
+
+    > .awards {
+      margin-top: $padding-basic * 3;
+    }
+
+    @include breakpoint(medium) {
+      overflow: visible;
+
+      > .awards {
+        margin-top: 0;
+      }
+    }
+  }
+
+  &__year-section + &__year-section {
+    @include breakpoint(medium) {
+      margin-top: $padding-basic * 6;
+    }
+  }
+}

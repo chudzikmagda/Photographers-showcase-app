@@ -1,4 +1,4 @@
-// Auto-generated gallery image metadata — 2026-10-21 18:23:31
+// Auto-generated gallery image metadata — 2026-12-09 19:51:06
 import type { GalleryItem } from '../types/gallery.types';
 
 export const galleryMetadataBwLandscapes: GalleryItem[] = [

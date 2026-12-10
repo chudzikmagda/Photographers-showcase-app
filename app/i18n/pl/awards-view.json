@@ -1,0 +1,17 @@
+{
+	"title": "Nagrody",
+	"awardCount_one": "{{count}} nagroda w {{year}}",
+	"awardCount_few": "{{count}} nagrody w {{year}}",
+	"awardCount_many": "{{count}} nagród w {{year}}",
+	"awardCount_other": "{{count}} nagrody w {{year}}",
+	"seo": {
+		"title": "Magda Chudzik | Fotografia - Nagrody",
+		"description": "Nagrody i wyróżnienia Magdy Chudzik w polskich i międzynarodowych konkursach fotograficznych.",
+		"keywords": "Magda Chudzik, nagrody fotograficzne, konkursy fotograficzne, fotografia krajobrazowa, fotografia miejska"
+	},
+	"breadcrumbs": {
+		"start": "Start",
+		"awards": "Nagrody"
+	}
+}
+

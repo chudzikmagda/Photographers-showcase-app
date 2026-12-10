@@ -1,5 +1,6 @@
 import * as AboutView from './about-view.json';
 import * as Alert from './alert.json';
+import * as AwardsView from './awards-view.json';
 import * as BwLandscapeView from './bw-landscape-view.json';
 import * as CityView from './city-view.json';
 import * as ColorLandscapeView from './color-landscape-view.json';
@@ -18,6 +19,7 @@ import * as WomensIceHockeyCracoviaView from './womens-ice-hockey-cracovia-view.
 export {
   AboutView,
   Alert,
+  AwardsView,
   BwLandscapeView,
   CityView,
   ColorLandscapeView,

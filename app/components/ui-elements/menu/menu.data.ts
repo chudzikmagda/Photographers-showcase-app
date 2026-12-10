@@ -4,6 +4,7 @@ export type MenuDataItem = { menuTitleKey: string; path: Paths };
 
 export const menuItems: MenuDataItem[] = [
   { menuTitleKey: 'Menu.about', path: Paths.ABOUT },
+  { menuTitleKey: 'Menu.awards', path: Paths.AWARDS },
   { menuTitleKey: 'Menu.city', path: Paths.CITY },
   { menuTitleKey: 'Menu.landscape', path: Paths.LANDSCAPE },
   { menuTitleKey: 'Menu.projects', path: Paths.PROJECTS },
