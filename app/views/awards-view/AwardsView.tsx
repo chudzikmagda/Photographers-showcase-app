@@ -5,15 +5,18 @@ import { ContentType } from '~/components/layout-elements/content/content.types'
 import PageShell from '~/components/layout-elements/page-shell/PageShell';
 import Breadcrumbs from '~/components/ui-elements/breadcrumbs/Breadcrumbs';
 import type { BreadcrumbItem } from '~/components/ui-elements/breadcrumbs/breadcrumbs.types';
+import { Languages } from '~/contexts/types/languages.types';
 import { useBreadcrumbs } from '~/hooks/useBreadcrumbs/useBreadcrumbs';
-import { awardsCards } from '~/views/awards-view/awards-view.data';
+import { getAwardsCards } from '~/views/awards-view/awards-view.data';
 import styles from '~/views/awards-view/awards-view.module.scss';
 import AwardsCard from '~/views/awards-view/components/awards-card/AwardsCard';
 
 const AwardsView: React.FC = () => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const baseKey = 'AwardsView';
   const breadcrumbItems: BreadcrumbItem[] = useBreadcrumbs(baseKey);
+  const language = i18n.resolvedLanguage === Languages.PL ? Languages.PL : Languages.EN;
+  const awardsCards = getAwardsCards(language);
   const years = [...new Set(awardsCards.map(({ year }) => year))].sort(
     (firstYear, secondYear) => secondYear - firstYear
   );
@@ -75,8 +78,12 @@ const AwardsView: React.FC = () => {
                     <div className={styles.awards}>
                       {awardsCards
                         .filter((card) => card.year === year)
-                        .map(({ id, ...cardProps }) => (
-                          <AwardsCard key={id} {...cardProps} />
+                        .map(({ id, ...cardProps }, index) => (
+                          <AwardsCard
+                            key={id}
+                            {...cardProps}
+                            eagerLoadFirstImage={year === years[0] && index === 0}
+                          />
                         ))}
                     </div>
                   </div>

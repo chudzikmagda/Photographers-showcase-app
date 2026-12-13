@@ -1,13 +1,16 @@
 export interface Award {
   title: string;
-  category: string;
+  organizer: string;
+  result: string;
   location?: string;
   date: string;
 }
 
 export interface AwardsCardProps {
-  image: string;
+  images: string[];
   awardsCount: number;
   year: number;
+  tagDescription: string;
   awards: Award[];
+  eagerLoadFirstImage?: boolean;
 }
