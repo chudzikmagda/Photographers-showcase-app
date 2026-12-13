@@ -4,6 +4,10 @@
 	"awardCount_few": "{{count}} nagrody w {{year}}",
 	"awardCount_many": "{{count}} nagród w {{year}}",
 	"awardCount_other": "{{count}} nagrody w {{year}}",
+	"photoAlt": "Nagrodzone zdjęcie {{number}}",
+	"previousPhoto": "Poprzednie zdjęcie",
+	"nextPhoto": "Następne zdjęcie",
+	"goToPhoto": "Przejdź do zdjęcia {{number}}",
 	"seo": {
 		"title": "Magda Chudzik | Fotografia - Nagrody",
 		"description": "Nagrody i wyróżnienia Magdy Chudzik w polskich i międzynarodowych konkursach fotograficznych.",

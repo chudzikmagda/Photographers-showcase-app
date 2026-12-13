@@ -1,15 +1,17 @@
 {
-	"title": "Awards",
-	"awardCount_one": "{{count}} award in {{year}}",
-	"awardCount_other": "{{count}} awards in {{year}}",
-	"seo": {
-		"title": "Magda Chudzik | Photography - Awards",
-		"description": "Awards and distinctions received by Magda Chudzik in Polish and international photography competitions.",
-		"keywords": "Magda Chudzik, photography awards, photography competitions, landscape photography, urban photography"
-	},
-	"breadcrumbs": {
-		"start": "Home",
-		"awards": "Awards"
-	}
+  "title": "Awards",
+  "awardCount_one": "{{count}} award in {{year}}",
+  "awardCount_other": "{{count}} awards in {{year}}",
+  "previousPhoto": "Previous photo",
+  "nextPhoto": "Next photo",
+  "goToPhoto": "Go to photo {{number}}",
+  "seo": {
+    "title": "Magda Chudzik | Photography - Awards",
+    "description": "Awards and distinctions received by Magda Chudzik in Polish and international photography competitions.",
+    "keywords": "Magda Chudzik, photography awards, photography competitions, landscape photography, urban photography"
+  },
+  "breadcrumbs": {
+    "start": "Home",
+    "awards": "Awards"
+  }
 }
-
