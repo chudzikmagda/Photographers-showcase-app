@@ -4,6 +4,7 @@ import * as BwLandscapeView from './bw-landscape-view.json';
 import * as CityView from './city-view.json';
 import * as ColorLandscapeView from './color-landscape-view.json';
 import * as ContactView from './contact-view.json';
+import * as CookieConsent from './cookie-consent.json';
 import * as Footer from './footer.json';
 import * as HomeView from './home-view.json';
 import * as KingOfBiebrzaRiverView from './king-of-biebrza-river-view.json';
@@ -22,6 +23,7 @@ export {
   CityView,
   ColorLandscapeView,
   ContactView,
+  CookieConsent,
   Footer,
   HomeView,
   KingOfBiebrzaRiverView,
