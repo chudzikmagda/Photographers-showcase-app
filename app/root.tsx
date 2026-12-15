@@ -1,7 +1,7 @@
 import './app.scss';
 import './i18n';
 
-import { type ReactNode, useEffect } from 'react';
+import { type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   isRouteErrorResponse,
@@ -14,12 +14,12 @@ import {
 } from 'react-router';
 
 import type { Route } from './+types/root';
+import CookieConsent from './components/ui-elements/cookie-consent/CookieConsent';
 import Spinner from './components/ui-elements/spinner/Spinner';
 import LanguageContext from './contexts/LanguageContext';
 import ThemeContext from './contexts/ThemeContext';
 import { useLanguage } from './hooks/useLanguage/useLanguage';
 import { useTheme } from './hooks/useTheme/useTheme';
-import { initAnalytics } from './shared/utils/analytics.utils';
 
 export const meta: Route.MetaFunction = () => [
   { charSet: 'utf-8' },
@@ -72,18 +72,16 @@ export default function App() {
   const navigation = useNavigation();
   const isNavigating = navigation.state !== 'idle';
 
-  useEffect(() => {
-    initAnalytics();
-  }, []);
-
   return (
     <AppProviders>
-      {isNavigating && (
-        <div className="navigation-loader" role="status" aria-live="polite">
-          <Spinner />
-        </div>
-      )}
-      <Outlet />
+      <CookieConsent>
+        {isNavigating && (
+          <div className="navigation-loader" role="status" aria-live="polite">
+            <Spinner />
+          </div>
+        )}
+        <Outlet />
+      </CookieConsent>
     </AppProviders>
   );
 }
