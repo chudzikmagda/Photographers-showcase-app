@@ -1,4 +1,4 @@
-// Auto-generated gallery image metadata — 2026-12-13 17:32:45
+// Auto-generated gallery image metadata — 2026-12-21 17:40:41
 import type { GalleryItem } from '../types/gallery.types';
 
 export const galleryMetadataCity: GalleryItem[] = [

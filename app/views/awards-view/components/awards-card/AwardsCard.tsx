@@ -1,5 +1,7 @@
 import { useTranslation } from 'react-i18next';
 
+import Badge from '~/components/ui-elements/badge/Badge';
+
 import styles from './awards-card.module.scss';
 import type { AwardsCardProps } from './awards-card.types';
 import AwardsCardCarousel from './AwardsCardCarousel';
@@ -36,7 +38,9 @@ const AwardsCard: React.FC<AwardsCardProps> = ({
           )
         )}
         <span className={styles['awards-card__tag']}>
-          {tagDescription || t('AwardsView.awardCount', { count: awardsCount, year })}
+          <Badge>
+            {tagDescription || t('AwardsView.awardCount', { count: awardsCount, year })}
+          </Badge>
         </span>
       </div>
 

@@ -1,19 +1,56 @@
 {
-	"title": "O mnie",
-	"intro": "Na co dzień pracuję jako <a><strong>software developer</strong></a>, z wykształcenia jestem <strong>fizykiem technicznym,</strong> w wolnych chwilach odpoczywam przy dobrej publicystyce, lubię zwiedzać i poznawać świat. Jednak <strong>od 2010 roku</strong> moją największą pasją jest <strong>fotografia.</strong>",
-	"paragraph1": "Swoją przygodę z fotografią rozpoczęłam od <strong><a>krajobrazów,</a></strong> głównie terenów południowej Polski i północnej Słowacji. Z czasem coraz częściej skłaniałam się ku <strong><a2>fotografii miejskiej,</a2> czarno-białej,</strong> fotografując w Krakowie, ale też na obszarze całej Europy środkowo-wschodniej. Od początku towarzyszyło mi w tym pragnienie poszukiwania <strong>minimalizmu i geometrii</strong> w otaczającym mnie świecie, chęć podążania za pięknem i zatrzymania go w kadrze na dłużej. ",
-	"paragraph2": "Wraz z upływem czasu rozwijałam siebie jako fotografa i swoje umiejętności w tej dziedzinie, kształtując własny styl i sposób przedstawiania rzeczywistości. Lubię na nowo definiować otoczenie, nierzadko przedstawiając <strong>proste elementy</strong> w niecodzienny sposób. W swoich pracach operuję <strong>światłem i czystą formą,</strong> nadając fotografiom nostalgicznego wyrazu. Wiem, że w zwykłych sytuacjach mogę odnaleźć niezliczone źródła inspiracji. Stale wyznaczam sobie nowe cele, ambitnie kroczę do przodu i pragnę się dalej rozwijać",
-	"paragraph3": "Moja wizja świata została doceniona w wielu <strong>konkursach fotograficznych,</strong> m.in. w International Photographer of the Year, Neutral Density Photography Awards, Tokyo International Photo Awards, The International Photography Awards, Urban Photo Awards, Wielkim Konkursie Fotograficznym National Geographic, Międzynarodowym Biennale Krajobrazu w Kielcach (FIAP), Międzynarodowym Festiwalu Fotografii i Filmu „Sztuka Natury”, Olsztyńskich Mistrzostwach Fotografii, Międzynarodowym Salonie Fotografii w Wojniczu (FIAP), Międzynarodowym Salonie Fotografii „Tylko jedno zdjęcie” (FIAP), Międzynarodowym Konkursie Fotograficznym „Krajobrazy Świata” (FIAP), Krajowym Salonie Fotografii Artystycznej. Jestem również autorką <strong>dwóch wystaw fotografii krajobrazowej</strong> „Magia chwili” i „Poranne cicho sza”. Moje fotografie pojawiły się na wielu wystawach zbiorowych w Polsce i za granicą",
-	"paragraph4": "Fotografia daje mi nieograniczone pole do działania. Dzięki niej mogę wyrażać siebie, tworzyć i pracować kreatywnie. To proces, a nie tylko produkt. I choć na pełne zadowolenie ze swoich zdjęć często czekam bardzo długo, cenię każdą chwilę, gdy mogę uchwycić w kadrze urok codzienności, który innym nieraz umyka. Mimo że nieustannie próbuję sprawdzać w nowych formach, wciąż jestem oczarowana każdym mglistym porankiem i przedstawianiem niespiesznej, niezwykłej atmosfery tego czasu – w mieście i poza nim.",
-	"paragraph5": "Kto wie, może pewnego dnia spotkamy się gdzieś o świcie pośród mgły na ulicy lub łonie natury?",
-	"contact": "Spotkasz mnie także tutaj:",
-	"seo": {
-		"description": "Galeria wyjątkowych i nagradzanych fotografii miejskich i krajobrazowych. W swoich pracach operuję światłem i czystą formą, nadając fotografiom nostalgicznego wyrazu.",
-		"keywords": "fotografia, fotografia krajobrazowa, fotografia miejska, street photo, polska fotografia, fine art, fotografia czarno-biała",
-		"title": "Magda Chudzik | Fotografia - O mnie"
-	},
-	"breadcrumbs": {
-		"start": "Start",
-		"about": "O mnie"
-	}
+  "title": "O mnie",
+  "intro1": "Fotografią zajmuję się od 2010 roku - to moja największa pasja i sposób na uważną obserwację świata. Równolegle na co dzień pracuję jako <a>software developer</a>, a w obu tych dziedzinach jestem samoukiem.",
+  "intro2": "Wszystkiego, co wiem o świetle, kompozycji czy <a>programowaniu</a>, nauczyłam się poprzez praktykę, eksperymenty i analizę. Ta niezależność ukształtowała mój styl pracy - łączę inżynierską precyzję i dbałość o detal z wrażliwością wizualną, prostolinijnym spojrzeniem oraz otwartością na drugiego człowieka.",
+  "beginningTitle": "Początki",
+  "beginning": "Swoją przygodę z fotografią rozpoczęłam od <a>krajobrazów</a>, głównie terenów południowej Polski i północnej Słowacji. To tam odkryłam miłość do mglistych wschodów słońca. Z czasem coraz częściej skłaniałam się ku <a2>fotografii miejskiej</a2>, czarno-białej, fotografując uśpiony Kraków. Od początku towarzyszyło mi w tym pragnienie poszukiwania minimalizmu i geometrii w otaczającym mnie świecie, chęć podążania za pięknem i zatrzymania go w kadrze na dłużej.",
+  "styleTitle": "Fundamenty stylu",
+  "style": "Moje podejście do obrazu opiera się na precyzyjnym kadrowaniu, geometrycznej dyscyplinie i miękkim, malarskim świetle. Buduję przemyślane, oczyszczone ze zbędnych detali kompozycje, w których prostota nie oznacza chłodu, lecz daje przestrzeń dla tego, co najważniejsze. Łączę wizualny porządek z dyskretnym zapisem emocji - niezależnie od tego, czy fotografuję cichy poranek w naturze, architekturę, czy dynamikę ludzkich spotkań.",
+  "challengesTitle": "Nowe wyzwania",
+  "challenges": "Z czasem w moich kadrach coraz więcej miejsca zaczął zajmować człowiek. Doświadczenie zdobyte w <a>fotografii krajobrazowej</a> i <a2>miejskiej</a2> - cierpliwość, wyczulenie na światło i kompozycyjny porządek - przeniosłam bezpośrednio do pracy z ludźmi. Jako dyskretna obserwatorka bez pośpiechu szukam prawdy chwili - autentycznych emocji, skupienia i drobnych gestów, które dzieją się pomiędzy słowami. Niezależnie od tego, czy realizuję wieloletnie <a3>projekty</a3> dokumentalne oparte na bliskich relacjach z bohaterami, czy fotografuję wydarzenia kulturalne i sportowe, zawsze zaglądam za kulisy. Tworzę spójne opowieści, pozwalając ludziom po prostu pozostać sobą by uchwycić niepowtarzalną atmosferę ich świata.",
+  "photographyTitle": "Fotografia to…",
+  "photography": "Fotografia daje mi nieograniczone pole do działania. Dzięki niej mogę wyrażać siebie, tworzyć i pracować kreatywnie. To proces, a nie tylko produkt; cenię każdą chwilę, kiedy mogę uchwycić w kadrze urok codzienności, który innym nieraz umyka. Mimo że nieustannie próbuję sprawdzać się w nowych formach, wciąż jestem oczarowana każdym mglistym porankiem i przedstawianiem niespiesznej, niezwykłej atmosfery tego czasu - w mieście i poza nim.",
+  "awardsTitle": "Nagrody",
+  "awardsIntro": "Moje prace były nagradzane w międzynarodowych i ogólnopolskich konkursach fotograficznych oraz prezentowane na wystawach w Polsce i za granicą.",
+  "awardsList": {
+    "selected": "Wybrane nagrody",
+    "all": "Zobacz wszystkie nagrody",
+    "nationalGeographic": {
+      "badge": "1 miejsce",
+      "title": "Wielki Konkurs National Geographic",
+      "category": "Miasto i woda"
+    },
+    "px3": {
+      "badge": "Brąz",
+      "title": "Prix de la Photographie (PX3)",
+      "category": "Architektura / Mosty"
+    },
+    "pspa": {
+      "badge": "2 miejsce",
+      "title": "Paris Street Photo Awards",
+      "category": "Fotografia uliczna i dokumentalna"
+    },
+    "glimpsesOfPodlasie": {
+      "badge": "3 miejsce",
+      "title": "Migawki z Podlasia",
+      "category": "Fotoreportaż"
+    },
+    "artOfNature": {
+      "badge": "1 miejsce",
+      "title": "Sztuka Natury",
+      "category": "Międzynarodowy Festiwal"
+    }
+  },
+  "invitationTitle": "Zaproszenie",
+  "invitation": "Wciąż szukam nowych historii do opowiedzenia - zarówno w ciszy porannej mgły, jak i za kulisami ludzkich spotkań. Mam nadzieję, że moje zdjęcia zatrzymają Cię na chwilę i pozwolą poczuć tę samą ciszę, której sama szukam z aparatem. A kto wie, może pewnego dnia spotkamy się gdzieś o świcie pośród mgły na ulicy lub na łonie natury?",
+  "contact": "Spotkasz mnie także tutaj:",
+  "seo": {
+    "description": "Poznaj Magdę Chudzik - fotografkę i software developerkę. O fotografii, krajobrazach, ludziach, świetle i poszukiwaniu nowych historii.",
+    "keywords": "fotografia, fotografia krajobrazowa, fotografia miejska, street photo, polska fotografia, fine art, fotografia czarno-biała",
+    "title": "Magda Chudzik | Fotografia - O mnie"
+  },
+  "breadcrumbs": {
+    "start": "Start",
+    "about": "O mnie"
+  }
 }

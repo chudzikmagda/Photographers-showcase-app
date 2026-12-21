@@ -1,4 +1,4 @@
-// Auto-generated gallery metadata index — 2026-12-13 17:32:46
+// Auto-generated gallery metadata index — 2026-12-21 17:40:41
 import { galleryMetadataBwLandscapes } from './bw-landscapes';
 import { galleryMetadataCity } from './city';
 import { galleryMetadataColorLandscapes } from './color-landscapes';

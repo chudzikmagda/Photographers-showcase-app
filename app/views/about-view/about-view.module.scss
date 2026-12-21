@@ -3,6 +3,12 @@
 @use '~/assets/styles/wrappers.scss' as *;
 
 .about-me {
+  &__content {
+    h2 {
+      font-size: 26px;
+    }
+  }
+
   &__breadcrumbs {
     margin-bottom: $padding-basic * 3;
   }

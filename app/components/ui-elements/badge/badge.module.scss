@@ -1,0 +1,25 @@
+@use '~/assets/styles/colors.scss' as *;
+
+.badge {
+  display: block;
+  color: $primary-light;
+  background-color: $primary-color;
+  border-radius: 0.25rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  overflow-wrap: anywhere;
+  pointer-events: none;
+  user-select: none;
+  backdrop-filter: blur(4px);
+
+  &--default {
+    padding: 4px 12px;
+    font-size: 0.6875rem;
+  }
+
+  &--compact {
+    padding: 2px 8px;
+    font-size: 0.58rem;
+  }
+}
