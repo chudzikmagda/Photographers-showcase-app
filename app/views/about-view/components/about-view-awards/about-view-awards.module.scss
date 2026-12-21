@@ -1,0 +1,135 @@
+@use '~/assets/styles/colors.scss' as *;
+@use '~/assets/styles/mixins.scss' as *;
+@use '~/assets/styles/variables.scss' as *;
+
+.about-awards {
+  width: 100%;
+  margin: 1.38rem 0 2rem;
+
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 3.25rem;
+    border-bottom: 1px solid $primary-color-20;
+  }
+
+  &__label {
+    color: $primary-color;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  &__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__item {
+    border-bottom: 1px solid $primary-color-20;
+  }
+
+  &__link {
+    display: grid;
+    grid-template-columns: 4.75rem minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 1rem;
+    min-height: 6.5rem;
+    color: $primary-dark;
+    text-decoration: none;
+
+    &:focus-visible {
+      outline: 2px solid $primary-color;
+      outline-offset: 4px;
+    }
+  }
+
+  &__logo {
+    width: 4.75rem;
+    height: 4.75rem;
+    display: block;
+    border-radius: 0.25rem;
+    object-fit: cover;
+  }
+
+  &__content {
+    min-width: 0;
+  }
+
+  &__title-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  &__title {
+    font-size: 0.9rem;
+    font-weight: 500;
+    line-height: 1.35;
+  }
+
+  &__category {
+    display: block;
+    margin-top: 0.12rem;
+    color: $primary-dark-70;
+    font-size: 0.78rem;
+    line-height: 1.45;
+  }
+
+  &__meta {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+  }
+
+  &__arrow {
+    color: $primary-dark-70;
+  }
+
+  &__all {
+    display: flex;
+    justify-content: center;
+    margin-top: 1.25rem;
+  }
+
+  @include breakpoint(medium) {
+    &__link {
+      min-height: 7rem;
+    }
+  }
+
+  @media (max-width: 560px) {
+    &__link {
+      grid-template-columns: 3.75rem minmax(0, 1fr) auto;
+      gap: 0.75rem;
+      min-height: 5.75rem;
+    }
+
+    &__logo {
+      width: 3.75rem;
+      height: 3.75rem;
+      font-size: 1.1rem;
+    }
+
+    &__title-row {
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 0.25rem;
+    }
+
+    &__title {
+      font-size: 0.82rem;
+    }
+
+    &__category {
+      font-size: 0.72rem;
+    }
+
+    &__arrow {
+      display: none;
+    }
+  }
+}
